@@ -1,3 +1,3 @@
 ﻿<h1> My midterm 01</h1>
 <p> Umer -01</p>
-Midterm 01 modify on GitHub
+Welcome to Midterm
